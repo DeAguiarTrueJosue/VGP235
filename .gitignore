@@ -44,7 +44,6 @@ sysinfo.txt
 crashlytics-build.properties
 
 # ===== Builds & packages =====
-*.apk
 *.aab
 *.unitypackage
 *.app

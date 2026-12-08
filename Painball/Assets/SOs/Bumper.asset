@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dbd22bf3e0ca2b40892b5d83d1b649d, type: 3}
+  m_Name: Bumper
+  m_EditorClassIdentifier: Assembly-CSharp::DecorationSO
+  decoName: Bumper
+  description: Demon's seat
+  price: 10
+  prefab: {fileID: 4059221174374845789, guid: 51af08408fed18346a8d566b4287b9da, type: 3}
+  stats:
+    value: 0
+    multiplier: 0
+    critChance: 0
+    critMultiplier: 2
+    addToBallValue: 0
+    addToBallMultiplier: 0
